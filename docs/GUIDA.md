@@ -3,6 +3,9 @@
 Questa guida spiega, passo per passo, come installare DOOM Mod Manager, come avviare le mod
 e come usare il controllo aggiornamenti per scaricare mod nuove e aggiornamenti.
 
+> Questo progetto esiste grazie ai creatori di mod della community di Doom: leggi i
+> ringraziamenti nel [README](../README.md).
+
 **Indice**
 1. [Cosa serve](#1-cosa-serve)
 2. [Scaricare il programma](#2-scaricare-il-programma)
