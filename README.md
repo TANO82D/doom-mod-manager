@@ -6,6 +6,30 @@ Installer e gestore di mod per **Doom / Doom II** su Windows, basato sul source 
 
 📖 **[Guida completa passo passo, con screenshot](docs/GUIDA.md)**
 
+## ❤️ Why this project exists, and a big thank you
+
+The Doom community has spent three decades doing something remarkable: keeping the **original Doom**, the very game
+so many of us grew up with, alive, fresh and surprising. New monsters, new weapons, whole new campaigns and total
+conversions are released every year, for free, by talented people who do it purely out of passion.
+
+DOOM Mod Manager was created for fans who love that work but are **less comfortable with the technical side**:
+finding the right source port, locating the WAD files, extracting archives and writing command lines.
+It takes care of those steps so that anyone can simply double-click and enjoy what the modders have built.
+
+**This tool does not contain or redistribute anyone's work.** Every mod is downloaded from its author's official page,
+so the creators keep full control and receive the downloads, views and feedback they deserve.
+
+Our heartfelt thanks go to:
+
+- **Every mod, map and megawad author** whose work is published on [ModDB](https://www.moddb.com/games/doom-ii/mods),
+  [idgames / Doomworld](https://www.doomworld.com/idgames/) and GitHub. You are the reason Doom never died.
+- **TheBlueSavior**, creator of [Project Malice](https://github.com/TheBlueSavior/Project-Malice).
+- **The [UZDoom](https://github.com/UZDoom/UZDoom) developers**, and everyone who worked on ZDoom and GZDoom before them.
+- **The [Freedoom](https://freedoom.github.io/) project**, for giving everyone a free way to play.
+- **id Software**, for creating Doom and releasing its source code in 1997.
+
+If you enjoy a mod, please visit its page, leave a comment or a rating, and support its author. 🤘
+
 ![Finestra delle novità](docs/img/03-finestra-aggiornamenti.jpg)
 
 ## Cosa fa
