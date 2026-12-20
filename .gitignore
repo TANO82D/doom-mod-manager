@@ -1,0 +1,10 @@
+# dati locali dell'utente
+Aggiornamenti/stato.json
+Aggiornamenti/registro.txt
+# mai pubblicare WAD commerciali o mod di altri
+*.wad
+*.WAD
+*.pk3
+*.zip
+*.rar
+*.7z
